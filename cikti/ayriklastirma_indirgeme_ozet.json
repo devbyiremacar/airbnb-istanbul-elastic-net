@@ -1,0 +1,78 @@
+{
+ "equal_width_kutu_sayilari": [
+  14635,
+  3298,
+  687,
+  99,
+  108
+ ],
+ "equal_freq_kutu_sayilari": [
+  3766,
+  3765,
+  3765,
+  3765,
+  3766
+ ],
+ "karar_agaci_kesimleri_taksim_km": [
+  0.85,
+  3.73,
+  23.37,
+  31.65
+ ],
+ "kmeans_merkezleri_taksim_km": [
+  2.56,
+  12.57,
+  26.43,
+  48.1,
+  71.69
+ ],
+ "chimerge_accommodates_aralik": [
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   16
+  ]
+ ],
+ "kavram_hiyerarsisi": {
+  "Avrupa": 15500,
+  "Anadolu": 3327
+ },
+ "data_cube_hucre": 114,
+ "rollup_hucre": 8,
+ "sikistirma": {
+  "csv_MB": 3.82,
+  "gzip_MB": 1.16,
+  "gzip_oran": 0.698,
+  "float64_MB": 7.31,
+  "float32_MB": 3.99,
+  "float32_max_hata": 3.7931927039380753e-06
+ },
+ "dosya_boyutlari_MB": {
+  "reviews.csv.gz": 82.5,
+  "neighbourhoods.geojson": 0.2,
+  "calendar.csv.gz": 23.1,
+  "neighbourhoods.csv": 0.0,
+  "listings.csv.gz": 13.6
+ },
+ "calendar_aggregation": {
+  "once_satir": 9939684,
+  "sonra_satir": 27232,
+  "oran": 0.9973
+ },
+ "reviews_aggregation": {
+  "once_satir": 624804,
+  "sonra_satir": 17571,
+  "oran": 0.9719
+ }
+}

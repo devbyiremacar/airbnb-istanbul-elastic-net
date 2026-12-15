@@ -1,0 +1,188 @@
+,0
+cat__license_cat_missing,-0.2645995302114827
+cat__property_type_Private room in rental unit,-0.1931173317632079
+num__accommodates,0.15171513164761483
+num__minimum_nights,-0.12715108728509852
+num__bedrooms,0.1122858448993817
+cat__room_type_Private room,-0.11060904842088568
+num__am_air conditioning,0.07280850576401242
+num__bath_shared,-0.05715836421748307
+num__host_is_superhost,0.05510289272783621
+num__longitude,0.05129781000680417
+num__am_elevator,0.038347015597606296
+num__am_oven,0.03658550001643532
+num__review_scores_cleanliness,0.03644526558913339
+num__days_since_last_review,0.035751252570134964
+cat__neighbourhood_Sisli,0.03538882889841475
+num__am_crib,0.0349774709947226
+num__availability_90,0.03485377211045806
+num__review_scores_location,0.03444871694912769
+num__am_smoke alarm,0.03204754001927717
+num__am_wine glasses,0.03141751292637468
+num__host_tenure_months,0.031313977905635594
+num__am_coffee,0.030817841402509913
+num__am_outdoor dining area,0.030534018047090678
+num__estimated_occupancy_l365d,-0.02896898718047083
+num__host_has_profile_pic,0.02761608165071512
+num__desc_len,0.027313631988715205
+num__am_hot water,-0.02731002746312069
+num__am_safe,0.025996253571227774
+num__calculated_host_listings_count_private_rooms,-0.024026386535726526
+num__am_tv,0.023696814412917697
+num__rev_avg_len,0.022197669261938495
+num__am_refrigerator,-0.022162471907822456
+num__am_laundromat nearby,-0.021975533372630463
+num__am_shampoo,0.02183353713193757
+num__am_luggage dropoff allowed,-0.021086878595727186
+num__host_in_turkey,-0.019146689390226956
+num__am_private patio or balcony,0.018312294879821243
+num__am_bidet,-0.01794367164232065
+num__am_essentials,0.017590415258369643
+num__am_view,0.01636045966848571
+num__days_since_first_review,-0.015541392246952808
+cat__neighbourhood_Fatih,-0.01478017844467759
+num__review_scores_value,-0.014746059924642833
+num__am_conditioner,0.014690429347976952
+num__availability_30,0.0136328804432356
+num__am_drying rack for clothing,-0.01322827958248457
+num__host_about_len,0.011739377855146466
+num__missingindicator_review_scores_cleanliness,0.011717115238376227
+num__am_smoking allowed,-0.011058260661060644
+num__am_hot water kettle,-0.011020197854585745
+num__am_body soap,-0.010862786231495627
+num__am_dryer,0.010791418215733924
+num__missingindicator_rev_tr_ratio,0.010736146936546911
+num__am_microwave,0.010608205674285033
+num__missingindicator_rev_avg_len,0.010414040617795158
+num__cal_summer_avail,0.010073026531405616
+num__am_exterior security cameras on property,-0.010036037339740428
+num__missingindicator_review_scores_accuracy,0.009595320547208894
+num__missingindicator_rev_recent_share,0.008808822028889277
+num__maximum_nights,0.008680059906068613
+num__cal_min_nights_median,-0.00791101737895642
+num__missingindicator_review_scores_checkin,0.007594595093490999
+num__am_first aid kit,0.007245947564608195
+num__am_hangers,0.006794908906216619
+cat__property_type_Room in hotel,0.006282886906798466
+num__am_extra pillows and blankets,-0.006126546267131086
+num__am_mosquito net,-0.005968949859904755
+num__am_long term stays allowed,-0.005963227715313372
+num__missingindicator_review_scores_rating,0.005892089728722322
+cat__license_cat_has_number,0.005759071744491586
+num__availability_365,0.005585675880518428
+num__beds,-0.005571071088920793
+num__missingindicator_review_scores_communication,0.0055681631498615495
+num__am_private entrance,0.004841576691887881
+cat__neighbourhood_Besiktas,0.004606750040024249
+num__latitude,0.004310468150010171
+num__number_of_reviews_l30d,-0.004072863995471874
+num__am_portable fans,-0.0037865524115192465
+num__am_fire extinguisher,0.0035504527287324767
+num__am_iron,0.003129947316115251
+num__missingindicator_bedrooms,-0.003096375562414456
+num__missingindicator_beds,0.0028143007027599995
+num__review_scores_communication,-0.002391296822875945
+num__am_self check-in,-0.002075977976895
+num__reviews_per_month,-0.001960578075358563
+num__missingindicator_review_scores_location,0.0017336109068057666
+num__missingindicator_days_since_first_review,0.0013247645150442514
+num__am_carbon monoxide alarm,0.0012159772540981078
+num__am_building staff,0.001080470287014056
+num__review_scores_rating,0.0007645281933981279
+num__missingindicator_days_since_last_review,0.0007643654650678623
+num__host_listings_count,0.000687305899407823
+num__n_baths,-0.000673058512270549
+num__missingindicator_reviews_per_month,0.0006145473721977425
+num__missingindicator_review_scores_value,0.0005885730799067106
+num__has_reviews,-4.4738623205818254e-05
+num__am_heating,0.0
+num__dist_taksim_km,-0.0
+num__amenity_count,0.0
+num__host_in_istanbul,-0.0
+num__host_location_missing,0.0
+num__desc_turkish,0.0
+num__host_identity_verified,-0.0
+num__review_scores_checkin,-0.0
+num__review_scores_accuracy,0.0
+num__number_of_reviews_ltm,-0.0
+num__calculated_host_listings_count,-0.0
+num__number_of_reviews,-0.0
+num__am_kitchen,-0.0
+num__am_washer,-0.0
+num__am_wifi,-0.0
+num__rev_tr_ratio,-0.0
+num__rev_recent_share,-0.0
+num__am_clothing storage,0.0
+num__am_stove,0.0
+num__am_pets allowed,-0.0
+num__am_freezer,-0.0
+num__am_dining table,0.0
+num__am_cleaning products,-0.0
+num__am_room-darkening shades,0.0
+num__am_shower gel,0.0
+num__am_cooking basics,-0.0
+num__am_bed linens,0.0
+num__missingindicator_n_baths,-0.0
+num__am_cleaning available during stay,-0.0
+num__am_lockbox,-0.0
+num__am_host greets you,0.0
+num__am_baking sheet,0.0
+num__am_parking,0.0
+num__am_dedicated workspace,-0.0
+num__am_dishes and silverware,0.0
+cat__property_type_Entire loft,0.0
+cat__property_type_Entire place,0.0
+cat__property_type_Entire serviced apartment,0.0
+cat__room_type_Hotel room,0.0
+cat__property_type_Entire condo,0.0
+cat__property_type_Entire guesthouse,-0.0
+cat__property_type_Entire home,-0.0
+cat__room_type_Entire home/apt,0.0
+cat__property_type_Private room in home,-0.0
+cat__property_type_Private room in serviced apartment,-0.0
+cat__property_type_Room in aparthotel,-0.0
+cat__property_type_Room in boutique hotel,0.0
+cat__property_type_Shared room in hotel,-0.0
+cat__property_type_Tiny home,0.0
+cat__property_type_infrequent_sklearn,0.0
+cat__neighbourhood_Adalar,0.0
+cat__neighbourhood_Arnavutkoy,-0.0
+cat__neighbourhood_Atasehir,0.0
+cat__neighbourhood_Avcilar,-0.0
+cat__property_type_Entire rental unit,-0.0
+cat__property_type_Entire villa,0.0
+cat__property_type_Private room in bed and breakfast,0.0
+cat__property_type_Private room in condo,-0.0
+cat__room_type_Shared room,-0.0
+cat__neighbourhood_Bayrampasa,0.0
+cat__neighbourhood_Basaksehir,0.0
+cat__neighbourhood_Bakirkoy,0.0
+cat__neighbourhood_Bahcelievler,0.0
+cat__neighbourhood_Bagcilar,0.0
+cat__neighbourhood_Buyukcekmece,0.0
+cat__neighbourhood_Beylikduzu,-0.0
+cat__neighbourhood_Beykoz,-0.0
+cat__neighbourhood_Eyup,-0.0
+cat__neighbourhood_Gaziosmanpasa,-0.0
+cat__neighbourhood_Kadikoy,0.0
+cat__neighbourhood_Kagithane,-0.0
+cat__neighbourhood_Kartal,-0.0
+cat__neighbourhood_Cekmekoy,-0.0
+cat__neighbourhood_Esenyurt,-0.0
+cat__neighbourhood_Beyoglu,-0.0
+cat__neighbourhood_Pendik,-0.0
+cat__neighbourhood_Maltepe,-0.0
+cat__neighbourhood_Kucukcekmece,-0.0
+cat__neighbourhood_Sariyer,0.0
+cat__neighbourhood_Tuzla,-0.0
+cat__neighbourhood_Umraniye,-0.0
+cat__neighbourhood_Sile,-0.0
+cat__neighbourhood_Silivri,0.0
+cat__neighbourhood_Zeytinburnu,0.0
+cat__neighbourhood_Uskudar,0.0
+cat__neighbourhood_infrequent_sklearn,-0.0
+cat__yaka_Anadolu,0.0
+cat__license_cat_exempt,-0.0
+cat__yaka_Avrupa,-0.0
+cat__license_cat_fake_placeholder,-0.0
+cat__license_cat_non_real_estate,0.0

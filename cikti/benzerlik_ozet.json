@@ -1,0 +1,16 @@
+{
+ "uzaklik_sira_korelasyonu_oklid_ile": {
+  "Öklid": 1.0,
+  "Manhattan": 0.988,
+  "Minkowski (p=3)": 0.998,
+  "Supremum": 0.982
+ },
+ "olcekleme_etkisi_spearman_ham_vs_zscore_oklid": 0.523,
+ "en_yakin_komsu_degisimi_olcekleme": 4,
+ "amenities_ortalama_SMC": 0.553,
+ "amenities_ortalama_Jaccard": 0.409,
+ "amenity_ortalama_doluluk": 0.552,
+ "near_dup_aciklama_cos>0.95": 8481,
+ "near_dup_ayni_host_orani": 0.613,
+ "knn_uzaklik_aykiri_ust_%1_esik": 2.041
+}

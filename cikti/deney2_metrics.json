@@ -1,0 +1,30 @@
+{
+ "MAE": 2429.710847544242,
+ "MSE": 84466220.60002545,
+ "RMSE": 9190.550614627256,
+ "R2": 0.08212551503698551,
+ "MedAE": 970.6142419745247,
+ "egitim_suresi_sn": 0.8560287952423096,
+ "n_train": 18827,
+ "n_test": 4911,
+ "n_features_raw": 117,
+ "n_features_model": 187,
+ "zero_coefs": 91,
+ "rapor": {
+  "train_start": 19642,
+  "exact_dup_removed": 4,
+  "near_dup_removed": 92,
+  "outlier_removed": 719,
+  "iqr_bounds_TL": [
+   532.0838100915987,
+   26153.965234963805
+  ],
+  "train_end": 18827,
+  "redundant_dropped": [
+   "calculated_host_listings_count_entire_homes",
+   "dist_sultanahmet_km",
+   "rev_unique_reviewers",
+   "cal_avail_ratio"
+  ]
+ }
+}

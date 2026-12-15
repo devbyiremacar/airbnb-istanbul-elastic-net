@@ -1,0 +1,91 @@
+sutun,tur,eksik_%
+id,Nominal (ID/URL),0.0
+listing_url,Nominal (ID/URL),0.0
+scrape_id,Nominal (ID/URL),0.0
+last_scraped,Tarih (aralık),0.0
+source,Nominal (kategorik),60.8
+name,Metin,0.0
+description,Metin,0.6
+neighborhood_overview,Tamamen boş,100.0
+picture_url,Nominal (ID/URL),0.0
+host_id,Nominal (ID/URL),0.0
+host_url,Nominal (ID/URL),0.0
+host_profile_id,Nominal (ID/URL),0.0
+host_profile_url,Nominal (ID/URL),0.0
+host_name,Nominal (kategorik),0.0
+host_since,Tamamen boş,100.0
+hosts_time_as_user_years,Sayısal (oran),0.0
+hosts_time_as_user_months,Sayısal (oran),0.0
+hosts_time_as_host_years,Sayısal (oran),0.0
+hosts_time_as_host_months,Sayısal (oran),0.0
+host_location,Nominal (kategorik),35.9
+host_about,Metin,58.6
+host_response_time,Tamamen boş,100.0
+host_response_rate,Tamamen boş,100.0
+host_acceptance_rate,Tamamen boş,100.0
+host_is_superhost,İkili (asimetrik/simetrik),0.0
+host_thumbnail_url,Nominal (ID/URL),100.0
+host_picture_url,Nominal (ID/URL),0.0
+host_neighbourhood,Tamamen boş,100.0
+host_listings_count,Sayısal (oran),0.0
+host_total_listings_count,Tamamen boş,100.0
+host_verifications,Tamamen boş,100.0
+host_has_profile_pic,İkili (asimetrik/simetrik),0.0
+host_identity_verified,İkili (asimetrik/simetrik),0.0
+neighbourhood,Tamamen boş,100.0
+neighbourhood_cleansed,Nominal (kategorik),0.0
+neighbourhood_group_cleansed,Tamamen boş,100.0
+latitude,Sayısal (oran),0.0
+longitude,Sayısal (oran),0.0
+property_type,Nominal (kategorik),0.0
+room_type,Nominal (kategorik),0.0
+accommodates,Sayısal (oran),0.0
+bathrooms,Tamamen boş,100.0
+bathrooms_text,Nominal (kategorik),0.4
+bedrooms,Sayısal (oran),0.1
+beds,Sayısal (oran),1.5
+amenities,Küme (liste),0.0
+price,Nominal (kategorik),9.8
+price_quote_checkin_date,Tarih (aralık),6.2
+price_quote_checkout_date,Tarih (aralık),6.2
+price_quote_total_price,Sayısal (oran),9.8
+price_quote_price_per_night,Sayısal (oran),9.8
+price_quote_raw,Nominal (kategorik),6.2
+minimum_nights,Sayısal (oran),0.0
+maximum_nights,Sayısal (oran),0.0
+minimum_minimum_nights,Sayısal (oran),0.0
+maximum_minimum_nights,Sayısal (oran),0.0
+minimum_maximum_nights,Sayısal (oran),0.0
+maximum_maximum_nights,Sayısal (oran),0.0
+minimum_nights_avg_ntm,Sayısal (oran),0.0
+maximum_nights_avg_ntm,Sayısal (oran),0.0
+calendar_updated,Tamamen boş,100.0
+has_availability,İkili (asimetrik/simetrik),1.7
+availability_30,Sayısal (oran),0.0
+availability_60,Sayısal (oran),0.0
+availability_90,Sayısal (oran),0.0
+availability_365,Sayısal (oran),0.0
+calendar_last_scraped,Tarih (aralık),0.0
+number_of_reviews,Sayısal (oran),0.0
+number_of_reviews_ltm,Sayısal (oran),0.0
+number_of_reviews_l30d,Sayısal (oran),0.0
+availability_eoy,Sayısal (oran),0.0
+number_of_reviews_ly,Sayısal (oran),0.0
+estimated_occupancy_l365d,Sayısal (oran),0.0
+estimated_revenue_l365d,Sayısal (oran),9.8
+first_review,Tarih (aralık),35.5
+last_review,Tarih (aralık),35.5
+review_scores_rating,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+review_scores_accuracy,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+review_scores_cleanliness,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+review_scores_checkin,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+review_scores_communication,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+review_scores_location,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+review_scores_value,"Sayısal (aralık, 0-5 sıralı ölçek)",35.5
+license,Nominal (kategorik),35.0
+instant_bookable,Tamamen boş,100.0
+calculated_host_listings_count,Sayısal (oran),0.0
+calculated_host_listings_count_entire_homes,Sayısal (oran),0.0
+calculated_host_listings_count_private_rooms,Sayısal (oran),0.0
+calculated_host_listings_count_shared_rooms,Sayısal (oran),0.0
+reviews_per_month,Sayısal (oran),35.5

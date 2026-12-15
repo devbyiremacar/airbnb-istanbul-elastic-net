@@ -1,0 +1,55 @@
+{
+ "agirlikli_ortalama_fiyat": 5547.865014023732,
+ "normallik": {
+  "ham_fiyat": {
+   "carpiklik": 100.28681879757357,
+   "dagostino_p": 0.0
+  },
+  "log_fiyat": {
+   "carpiklik": 0.17119755762552843,
+   "dagostino_p": 1.5674211221428522e-275
+  }
+ },
+ "en_yuksek_korelasyonlar": {
+  "bedrooms ~ beds": 0.768,
+  "accommodates ~ beds": 0.592,
+  "accommodates ~ bedrooms": 0.539,
+  "minimum_nights ~ number_of_reviews": 0.227,
+  "minimum_nights ~ calculated_host_listings_count": 0.169,
+  "number_of_reviews ~ review_scores_rating": 0.146
+ },
+ "fiyat_pearson_vs_spearman": {
+  "accommodates": [
+   0.093,
+   0.518
+  ],
+  "bedrooms": [
+   0.066,
+   0.39
+  ],
+  "beds": [
+   0.061,
+   0.375
+  ],
+  "minimum_nights": [
+   -0.004,
+   -0.34
+  ],
+  "number_of_reviews": [
+   -0.006,
+   0.163
+  ],
+  "availability_365": [
+   0.013,
+   -0.059
+  ],
+  "review_scores_rating": [
+   0.014,
+   0.174
+  ],
+  "calculated_host_listings_count": [
+   0.004,
+   0.29
+  ]
+ }
+}

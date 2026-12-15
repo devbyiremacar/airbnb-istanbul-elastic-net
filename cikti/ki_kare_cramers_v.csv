@@ -1,0 +1,7 @@
+degisken_1,degisken_2,chi2,sd,p,cramers_v
+room_type,neighbourhood_cleansed,2673.5,114,0.0,0.181
+room_type,host_is_superhost,1097.0,3,1.5923205704013855e-237,0.201
+host_is_superhost,host_identity_verified,5.7,1,0.016611161668468995,0.015
+license_missing,room_type,562.2,3,1.5555967478120003e-121,0.144
+price_band,room_type,3081.1,9,0.0,0.205
+price_band,neighbourhood_cleansed,2082.9,114,0.0,0.168

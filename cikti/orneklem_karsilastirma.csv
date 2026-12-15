@@ -1,0 +1,5 @@
+yontem,satir,indirgeme_orani,ort_uzunluk,pop_ort,KS_istatistigi,ilce_dagilim_TVD,tekrarlanan_satir
+SRSWOR,20000,0.968,224.5,228.6,0.0105,0.0077,0
+SRSWR,20000,0.968,228.3,228.6,0.0043,0.008,269
+Stratified (ilçe),20002,0.968,228.0,228.6,0.004,0.0002,0
+Cluster (ilan = küme),19376,0.969,238.0,228.6,0.0198,0.0757,0

@@ -1,0 +1,30 @@
+{
+ "pca_once_PC1_PC2_varyans": [
+  0.7929,
+  0.2045
+ ],
+ "pca_sonra_PC1_PC2_varyans": [
+  0.2012,
+  0.0783
+ ],
+ "pca_sonra_95_icin_bilesen": 83,
+ "pca_once_PC1_en_buyuk_yuk": "id",
+ "deney1_sifir_katsayi": 15,
+ "deney1_katsayi": 58,
+ "deney2_sifir_katsayi": 91,
+ "deney2_katsayi": 187,
+ "olceksiz_oklid_en_buyuk_katki": {
+  "availability_365": 0.771,
+  "dist_taksim_km": 0.211,
+  "beds": 0.007
+ },
+ "ozellik_asamalari": {
+  "Ham sütun": 90,
+  "Deney I (hazır sayısal)": 58,
+  "Boş / gereksiz / sızıntı sonrası": 55,
+  "Özellik üretimi sonrası": 117,
+  "Fazlalık analizi sonrası": 113,
+  "Model girdisi (one-hot + gösterge)": 187,
+  "L1 sonrası sıfır olmayan": 96
+ }
+}
