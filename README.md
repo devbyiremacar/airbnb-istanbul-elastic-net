@@ -18,12 +18,18 @@ airbnb-proje/
 └── requirements.txt
 ```
 
-## Ham veriyi indirme
-Ham veri dosyaları boyutları nedeniyle (ör. `reviews.csv.gz` ~79 MB) depoya eklenmedi. Çalıştırmadan önce:
+## Veri seti
+Ham veri boyutu nedeniyle depoya eklenmedi. Projede kullanılan **Inside Airbnb İstanbul, 25 Eylül 2026** snapshot'ının doğrudan indirme linkleri (lisans: CC BY 4.0):
 
-1. https://insideairbnb.com/get-the-data/ sayfasında **Istanbul, Marmara, Turkey** bölümüne gidin (bu projede **25 Eylül 2026** snapshot'ı kullanıldı; daha yeni bir snapshot sonuçları biraz değiştirebilir).
-2. Şu 5 dosyayı indirin: `listings.csv.gz`, `calendar.csv.gz`, `reviews.csv.gz`, `neighbourhoods.csv`, `neighbourhoods.geojson`.
-3. Proje kök dizininde `data/` klasörü oluşturup dosyaları buraya koyun.
+| Dosya | Link |
+|---|---|
+| `listings.csv.gz` | https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/data/listings.csv.gz |
+| `calendar.csv.gz` | https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/data/calendar.csv.gz |
+| `reviews.csv.gz` | https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/data/reviews.csv.gz |
+| `neighbourhoods.csv` | https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/visualisations/neighbourhoods.csv |
+| `neighbourhoods.geojson` | https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/visualisations/neighbourhoods.geojson |
+
+Bu 5 dosyayı proje kök dizininde bir `data/` klasörüne koyun. Inside Airbnb eski snapshot'ları zamanla kaldırabilir; linkler çalışmazsa https://insideairbnb.com/get-the-data/ sayfasındaki güncel İstanbul verisini kullanın (sonuçlar biraz değişebilir).
 
 Ön işlenmiş train/test verisi (`islenmis_veri/`) ve hazır çıktılar (`cikti/`) depoda bulunur; ham veri olmadan da sonuçlar incelenebilir.
 
